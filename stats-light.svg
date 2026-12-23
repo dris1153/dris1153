@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">DuongMinhTien&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 28, Total Commits  : 1480, Total PRs: 159, Total Issues: 21, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 28, Total Commits  : 1483, Total PRs: 159, Total Issues: 21, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 120.61564165070735;
+        stroke-dashoffset: 120.5844484841087;
       }
     }
   
